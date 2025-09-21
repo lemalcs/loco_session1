@@ -16,5 +16,70 @@ target/
 # MSVC Windows builds of rustc generate these, which store debugging information
 *.pdb
 
+# Database files
 *.sqlite
 *.sqlite-*
+*.db
+*.db-*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Coverage reports
+tarpaulin-report.html
+cobertura.xml
+lcov.info
+
+# Flamegraph outputs
+flamegraph.svg
+perf.data*
+
+# Benchmarking
+criterion/
+
+# Documentation build
+doc/
+
+# Session files (if using file-based sessions)
+sessions/
+
+# Upload directories
+uploads/
+static/uploads/
+
+# Cache directories
+.cache/
+
+# Lock files for other package managers (if using)
+yarn.lock
+package-lock.json
